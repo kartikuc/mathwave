@@ -21,3 +21,15 @@ Use a recent Chromium-based browser (Chrome, Edge, Brave). Click once anywhere t
 - `src/views`: Studio, Arrangement, Piano Roll, Drum Sequencer, Math Synth, Synth Lab, Mixer, Assistant
 - `src/util`: music theory, assistant generators, WAV and MIDI encoding
 - `src/persist`: IndexedDB storage
+
+## Hosting on GitHub Pages
+
+`.github/workflows/pages.yml` builds the app and deploys it on every push to `main`.
+One-time setup: in the repository, go to **Settings → Pages → Build and deployment → Source** and choose **GitHub Actions**.
+The site will be at `https://<user>.github.io/<repo>/`.
+
+To build for any sub-path yourself, run `BASE_PATH=/mathwave/ npm run build`.
+
+## Windows desktop app
+
+Run `npm run dist:win` to build `release/MathWave-<version>-portable.exe` and a zip. On your own machine, `npm run app` runs the desktop version.
